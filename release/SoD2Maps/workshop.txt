@@ -1,0 +1,10 @@
+version=1
+id=3842926172
+title=KnoxMap SoD2Map
+description=Девять регионов, расширяющих общий мир Project Zomboid B42.22: 5 658 ячеек.
+description=Trumbull Valley — 930; Meagher Valley — 650; Drucker County — 650; Cascade Hills — 650; Providence Ridge — 650; Danforth — 400; Harran City — 576; The Following — 576; Dread Dawn — 576.
+description=Необходимы Omsk Expansion и PZBigBuffer; также включите зависимости Omsk Expansion.
+description=Карты вдохновлены State of Decay, Dying Light и Dread Dawn. Неофициальный фанатский проект.
+description=Для исправленной геометрии создайте новый мир: посещённые ячейки существующих сохранений сохраняют прежнюю версию карты.
+tags=Build 42;Map;
+visibility=public
