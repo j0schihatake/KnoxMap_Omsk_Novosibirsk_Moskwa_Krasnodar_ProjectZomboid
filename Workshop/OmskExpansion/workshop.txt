@@ -1,0 +1,10 @@
+version=1
+id=3842859537
+title=KnoxMap OMSK EXPANSION
+description=Omsk Expansion — расширение основной карты Project Zomboid B42.22.
+description=4 069 ячеек: Омск, Исилькуль, Солнцевка/Водяное, Краснодар, Новосибирск, Москва и окрестности.
+description=Необходимы Erika's Tiles и PZBigBuffer. Для соседних регионов включите отдельный мод KnoxMap SoD2Map.
+description=Изменённые участки проверяйте в новом мире; уже посещённые ячейки существующих сохранений хранят прежнюю карту.
+description=Данные карты: © OpenStreetMap contributors, Open Database License (ODbL): https://www.openstreetmap.org/copyright. Сведения об источниках — в ATTRIBUTION.txt внутри мода.
+tags=Build 42;Map
+visibility=public

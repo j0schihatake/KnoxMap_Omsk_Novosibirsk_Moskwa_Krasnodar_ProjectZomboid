@@ -1,0 +1,6 @@
+version=1
+id=3844003613
+title=PZBigBuffer
+description=Мод расширяет буффер для сохранения елементов ячеек карты, лут в зданиях и другое
+tags=Build 42
+visibility=public
