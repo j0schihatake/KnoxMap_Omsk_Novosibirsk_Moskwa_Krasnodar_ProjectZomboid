@@ -1,0 +1,2 @@
+cells/**/*.lotheader filter=lfs diff=lfs merge=lfs -text
+cells/**/*.lotpack filter=lfs diff=lfs merge=lfs -text
